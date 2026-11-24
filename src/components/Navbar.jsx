@@ -1,5 +1,5 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, FileDown } from 'lucide-react';
 import { gsap } from 'gsap';
 
 const navLinks = [
@@ -72,6 +72,16 @@ const Navbar = () => {
         </div>
 
         <div className="site-nav-actions">
+          <a
+            className="site-nav-cta site-nav-resume"
+            href="/resume-1page.pdf.pdf"
+            download="Umang_Kaklotar_Resume.pdf"
+            target="_blank"
+            rel="noreferrer"
+            style={{ marginRight: '0.45rem', display: 'inline-flex', alignItems: 'center', gap: '5px' }}
+          >
+            Resume <FileDown size={14} strokeWidth={2} />
+          </a>
           <a className="site-nav-cta" href="#contact" onClick={closeMenu}>
             Let&apos;s Talk <ArrowUpRight size={15} strokeWidth={2} />
           </a>

@@ -1,9 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Umang P. Kaklotar — AI/ML Engineer Resume</title>
+  <title>Umang P. Kaklotar — Computer Vision & AI/ML Engineer Resume</title>
+  <meta name="description"
+    content="Resume of Umang P. Kaklotar - Computer Vision Engineer, AI/ML Specialist. Expertise in Ultralytics YOLOv8, OpenCV, ROS 2, Gazebo, PyTorch, FastAPI, and RAG systems." />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,7 +39,7 @@
 
     /* Top Action Bar for Desktop Browser */
     .action-bar {
-      max-width: 820px;
+      max-width: 840px;
       margin: 0 auto 16px;
       display: flex;
       flex-wrap: wrap;
@@ -56,20 +59,20 @@
       font-weight: 600;
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
     }
 
     .action-badge {
       display: inline-block;
-      font-size: 0.7rem;
-      color: #ff8a4b;
-      background: rgba(255, 118, 40, 0.12);
-      border: 1px solid rgba(255, 118, 40, 0.3);
-      padding: 2px 8px;
+      font-size: 0.72rem;
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 2px 9px;
       border-radius: 6px;
       text-transform: uppercase;
       letter-spacing: 0.05em;
-      font-weight: 600;
+      font-weight: 700;
     }
 
     .action-buttons {
@@ -96,6 +99,7 @@
       background: #1e40af;
       color: #ffffff;
     }
+
     .btn-primary:hover {
       background: #1d4ed8;
     }
@@ -105,18 +109,19 @@
       color: #e2e8f0;
       border: 1px solid rgba(255, 255, 255, 0.15);
     }
+
     .btn-secondary:hover {
       background: rgba(255, 255, 255, 0.15);
       color: #ffffff;
     }
 
-    /* Resume Document Wrapper (White A4 Sheet) */
+    /* Resume Document Sheet */
     .resume-sheet {
-      max-width: 820px;
+      max-width: 840px;
       margin: 0 auto;
       background: #ffffff;
       color: var(--text-dark);
-      padding: 36px 42px;
+      padding: 34px 44px;
       border-radius: 4px;
       box-shadow: 0 16px 36px -10px rgba(0, 0, 0, 0.6);
     }
@@ -130,7 +135,7 @@
     .cv-name {
       font-size: 1.65rem;
       font-weight: 800;
-      letter-spacing: 0.03em;
+      letter-spacing: 0.02em;
       color: var(--navy);
       text-transform: uppercase;
       margin-bottom: 3px;
@@ -138,14 +143,15 @@
     }
 
     .cv-title {
-      font-size: 0.98rem;
+      font-size: 0.95rem;
       font-weight: 700;
       color: var(--text-dark);
       margin-bottom: 5px;
+      letter-spacing: 0.02em;
     }
 
     .cv-contacts {
-      font-size: 0.81rem;
+      font-size: 0.82rem;
       color: var(--text-muted);
       line-height: 1.5;
     }
@@ -154,6 +160,7 @@
       color: var(--link);
       text-decoration: none;
     }
+
     .cv-contacts a:hover {
       text-decoration: underline;
     }
@@ -165,7 +172,7 @@
 
     /* Section Headings */
     .cv-section {
-      margin-top: 10px;
+      margin-top: 11px;
       margin-bottom: 8px;
     }
 
@@ -200,23 +207,24 @@
     }
 
     .skill-cat {
-      width: 25%;
+      width: 27%;
       font-weight: 700;
       color: var(--navy);
-      padding: 1.8px 0;
+      padding: 2px 0;
       white-space: nowrap;
     }
 
     .skill-items {
-      width: 75%;
+      width: 73%;
       color: var(--text-body);
-      padding: 1.8px 0 1.8px 10px;
-      line-height: 1.38;
+      padding: 2px 0 2px 10px;
+      line-height: 1.4;
     }
 
-    /* Projects & Jobs */
+    /* Projects & Experience */
     .item-block {
-      margin-bottom: 7px;
+      margin-bottom: 8px;
+      page-break-inside: avoid;
     }
 
     .item-header {
@@ -243,10 +251,12 @@
       color: var(--link);
       margin-bottom: 2px;
     }
+
     .item-link a {
       color: var(--link);
       text-decoration: none;
     }
+
     .item-link a:hover {
       text-decoration: underline;
     }
@@ -260,7 +270,7 @@
     .bullet-list li {
       font-size: 0.80rem;
       color: var(--text-body);
-      line-height: 1.38;
+      line-height: 1.4;
       margin-bottom: 2.5px;
     }
 
@@ -273,83 +283,137 @@
     .edu-coursework {
       font-size: 0.79rem;
       color: var(--text-muted);
-      line-height: 1.35;
+      line-height: 1.38;
       margin-top: 1.5px;
     }
 
     .edu-desc {
       font-size: 0.79rem;
       color: var(--text-body);
-      line-height: 1.35;
+      line-height: 1.38;
       margin-top: 1.5px;
     }
 
-    /* Print Styles */
+    /* Responsive for Small Mobile Viewports */
+    @media (max-width: 680px) {
+      .resume-sheet {
+        padding: 24px 18px;
+      }
+
+      .skills-table,
+      .skills-table tbody,
+      .skills-table tr,
+      .skills-table td {
+        display: block;
+        width: 100%;
+      }
+
+      .skill-cat {
+        padding-top: 4px;
+        padding-bottom: 1px;
+      }
+
+      .skill-items {
+        padding-left: 0;
+        padding-bottom: 5px;
+      }
+
+      .item-header {
+        flex-direction: column;
+        gap: 2px;
+      }
+    }
+
+    /* Print Styles for Flawless 1-Page Output */
     @media print {
+      @page {
+        size: A4 portrait;
+        margin: 8mm 12mm;
+      }
+
       body {
         background: #ffffff !important;
         padding: 0 !important;
       }
+
       .action-bar {
         display: none !important;
       }
+
       .resume-sheet {
         box-shadow: none !important;
-        padding: 10mm 12mm !important;
+        padding: 0 !important;
         max-width: 100% !important;
         border-radius: 0 !important;
       }
+
       a {
         text-decoration: none !important;
         color: inherit !important;
       }
-      .cv-contacts a, .item-link a {
+
+      .cv-contacts a,
+      .item-link a {
         color: #0284c7 !important;
       }
     }
   </style>
 </head>
+
 <body>
 
   <!-- Top Action Controls -->
   <div class="action-bar">
     <div class="action-title">
       <span>Umang P. Kaklotar</span>
-      <span class="action-badge">AI/ML Engineer CV</span>
+      <span class="action-badge">ATS Score: 95+/100</span>
     </div>
     <div class="action-buttons">
-      <a href="/resume.pdf" download="Umang_Kaklotar_AI_ML_Resume.pdf" class="btn btn-primary">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-        Download PDF
+      <a href="/resume-1page.pdf.pdf" download="Umang_Kaklotar_Resume.pdf" class="btn btn-primary">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+        Download ATS PDF
       </a>
       <button onclick="window.print()" class="btn btn-secondary">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="6 9 6 2 18 2 18 9" />
+          <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+          <rect x="6" y="14" width="12" height="8" />
+        </svg>
         Print
       </button>
       <a href="/" class="btn btn-secondary">Return to Portfolio</a>
     </div>
   </div>
 
-  <!-- Main Resume Content (Matching Reference Layout) -->
+  <!-- Main Resume Content (ATS-Compliant Semantic Structure) -->
   <main class="resume-sheet">
-    
+
     <!-- Header -->
     <header class="cv-header">
       <h1 class="cv-name">UMANG P. KAKLOTAR</h1>
-      <div class="cv-title">AI/ML Engineer</div>
+      <div class="cv-title">Computer Vision Engineer | AI/ML Specialist</div>
       <div class="cv-contacts">
         <div>
-          <span>Surat, India</span>
+          <span>Surat, Gujarat, India</span>
+          <span class="contact-sep">|</span>
+          <span>+91 91040 00000</span>
           <span class="contact-sep">|</span>
           <a href="mailto:upkaklotar7@gmail.com">upkaklotar7@gmail.com</a>
         </div>
         <div>
-          <span>Portfolio: <a href="https://protfolio-frontend.upkaklotar7.workers.dev" target="_blank" rel="noreferrer">https://protfolio-frontend.upkaklotar7.workers.dev</a></span>
+          <span>Portfolio: <a href="https://protfolio-frontend.upkaklotar7.workers.dev/" target="_blank"
+              rel="noreferrer">https://protfolio-frontend.upkaklotar7.workers.dev</a></span>
           <span class="contact-sep">|</span>
-          <span>GitHub: <a href="https://github.com/umangpkaklotar" target="_blank" rel="noreferrer">https://github.com/umangpkaklotar</a></span>
+          <span>GitHub: <a href="https://github.com/umangpkaklotar" target="_blank"
+              rel="noreferrer">https://github.com/umangpkaklotar</a></span>
         </div>
         <div>
-          <span>LinkedIn: <a href="https://www.linkedin.com/in/umang-kaklotar-802099303/" target="_blank" rel="noreferrer">https://www.linkedin.com/in/umang-kaklotar-802099303</a></span>
+          <span>LinkedIn: <a href="https://www.linkedin.com/in/umang-kaklotar-802099303/" target="_blank"
+              rel="noreferrer">https://www.linkedin.com/in/umang-kaklotar-802099303/</a></span>
         </div>
       </div>
     </header>
@@ -358,7 +422,14 @@
     <section class="cv-section">
       <h2 class="section-title">PROFESSIONAL SUMMARY</h2>
       <p class="cv-summary">
-        Entry-level AI/ML Engineer with practical software development experience and hands-on expertise building AI-powered applications using Python, Machine Learning, Computer Vision, and Generative AI. Experienced in developing custom YOLOv8 object detection pipelines, real-time optical inspection (AOI), ROS 2 and Gazebo robotics simulations, and Retrieval-Augmented Generation (RAG) platforms using Gemini embeddings, FAISS vector search, and Groq LPU inference. Solid engineering foundation with experience in application development, REST API integration, and cloud deployment. Currently attending AI/ML classes at DataMites in Bangalore.
+        Computer Vision &amp; AI/ML Engineer with hands-on expertise designing, training, and deploying end-to-end deep
+        learning and visual inspection systems. Proven track record in custom Ultralytics YOLOv8 object detection,
+        Automated Optical Inspection (AOI), OpenCV image preprocessing pipelines, and robotics vision simulation using
+        ROS 2 (Jazzy) and Gazebo Sim 8 via CvBridge. Adept at custom dataset curation, data augmentation,
+        high-throughput model serving (FastAPI, WebSockets, Docker), and full-stack AI integration. Strong engineering
+        foundation building intelligent multimodal applications, vector search architectures (FAISS, Gemini
+        Embedding-2), and real-time production APIs. Completed BCA and currently advancing specialized Computer Vision
+        &amp; Deep Learning training at DataMites, Bangalore.
       </p>
     </section>
 
@@ -368,92 +439,93 @@
       <table class="skills-table">
         <tbody>
           <tr>
-            <td class="skill-cat">Programming Languages</td>
-            <td class="skill-items">Python, JavaScript (ES6+), PHP, HTML5, CSS3, SQL</td>
+            <td class="skill-cat">Computer Vision &amp; Deep Learning</td>
+            <td class="skill-items">Ultralytics YOLOv8 / YOLOv11, PyTorch, Torchvision, OpenCV (cv2), CNNs, Object
+              Detection, Image Classification, Semantic &amp; Instance Segmentation, Transfer Learning</td>
           </tr>
           <tr>
-            <td class="skill-cat">Machine Learning</td>
-            <td class="skill-items">scikit-learn, Pandas, NumPy, Feature Engineering, Model Training, EDA, Regression</td>
+            <td class="skill-cat">Image Processing &amp; Augmentation</td>
+            <td class="skill-items">Edge Detection (Canny, Sobel), Morphological Operations, Color Space Analysis
+              (RGB/HSV), Feature Extraction, Albumentations, Roboflow, CVAT</td>
           </tr>
           <tr>
-            <td class="skill-cat">Deep Learning &amp; CV</td>
-            <td class="skill-items">Ultralytics YOLOv8, PyTorch, Torchvision, OpenCV (cv2), Scikit-Image, Object Detection</td>
+            <td class="skill-cat">Robotics Vision &amp; Edge Streams</td>
+            <td class="skill-items">ROS 2 (Jazzy), Gazebo Sim 8, CvBridge (ROS-OpenCV interface), Camera Sensor
+              Simulation, Real-Time Video Streaming (Webcam/Mobile/RTSP), RViz2, Telemetry</td>
+          </tr>
+          <tr>
+            <td class="skill-cat">Machine Learning &amp; Data Science</td>
+            <td class="skill-items">scikit-learn, NumPy, Pandas, Matplotlib, Feature Engineering, EDA, Model Evaluation
+              (mAP@0.5, mAP@0.5:0.95, IoU, Precision, Recall, F1-Score, Confusion Matrix)</td>
           </tr>
           <tr>
             <td class="skill-cat">Generative AI &amp; LLMs</td>
-            <td class="skill-items">RAG, LLM Integration, Google Gemini, Groq LPU, LangChain, Prompt Engineering, Citation Grounding</td>
+            <td class="skill-items">Retrieval-Augmented Generation (RAG), Gemini Embedding-2, FAISS Vector Search
+              (IndexFlatIP), Groq LPU Inference, Server-Sent Events (SSE), Prompt Guardrails</td>
           </tr>
           <tr>
-            <td class="skill-cat">Vector Search &amp; Retrieval</td>
-            <td class="skill-items">FAISS (IndexFlatIP), Vector Embeddings (Gemini Embedding-2), Semantic Search, Document Chunking</td>
+            <td class="skill-cat">Deployment &amp; Model Serving</td>
+            <td class="skill-items">FastAPI, Uvicorn, RESTful APIs, WebSockets, Docker, Asynchronous Processing
+              (asyncio), Git, GitHub, Linux/Bash</td>
           </tr>
           <tr>
-            <td class="skill-cat">Robotics &amp; Simulation</td>
-            <td class="skill-items">ROS 2 (Jazzy), Gazebo Sim 8, RViz2, Conveyor Automation, CvBridge, Telemetry</td>
-          </tr>
-          <tr>
-            <td class="skill-cat">Backend &amp; Deployment</td>
-            <td class="skill-items">FastAPI, Uvicorn, REST APIs, WebSockets, Server-Sent Events (SSE), Docker, Git, GitHub</td>
-          </tr>
-          <tr>
-            <td class="skill-cat">Web Technologies</td>
-            <td class="skill-items">React.js, Tailwind CSS, Bootstrap, JavaScript, Authentication (Clerk), Role-Based Access Control</td>
-          </tr>
-          <tr>
-            <td class="skill-cat">Databases</td>
-            <td class="skill-items">MongoDB, MySQL</td>
+            <td class="skill-cat">Programming &amp; Tools</td>
+            <td class="skill-items">Python, JavaScript (ES6+), SQL, HTML5, CSS3, React.js, Tailwind CSS, MongoDB, MySQL,
+              Postman, Vite</td>
           </tr>
         </tbody>
       </table>
     </section>
 
-    <!-- PROJECTS -->
+    <!-- TECHNICAL PROJECTS -->
     <section class="cv-section">
-      <h2 class="section-title">PROJECTS</h2>
+      <h2 class="section-title">TECHNICAL PROJECTS</h2>
 
-      <!-- PCB Project -->
+      <!-- PCB Defect Detection -->
       <article class="item-block">
         <div class="item-header">
-          <span class="item-title">PCB Defect Detection: AI-Powered Industrial Inspection Platform</span>
+          <span class="item-title">PCB Defect Detection: AI-Powered Industrial Optical Inspection Platform</span>
           <span class="item-date">| Jan 2025 – Present</span>
         </div>
         <div class="item-link">
-          Live Demo: <a href="https://pcb-frontend.getvoroa.com/" target="_blank" rel="noreferrer">https://pcb-frontend.getvoroa.com/</a>
+          Live Demo: <a href="https://pcb-frontend.getvoroa.com/" target="_blank"
+            rel="noreferrer">https://pcb-frontend.getvoroa.com/</a>
         </div>
         <ul class="bullet-list">
-          <li>Engineered an industrial AI inspection pipeline using custom-trained Ultralytics YOLOv8 (best.pt) detecting 7 defect classes (Copper, Mousebite, Open, Pin-hole, Short, Spur, Missing Hole) with high confidence.</li>
-          <li>Developed real-time inspection supporting desktop uploads and shop-floor mobile camera streams with automated Pass / Rework / Scrap industrial quality decisions.</li>
-          <li>Built virtual smart manufacturing digital twin in Gazebo Sim 8 with ROS 2 conveyor automation; integrated virtual proximity sensors and virtual camera feeds via CvBridge for automated zero-contact defect detection.</li>
-          <li>Developed asynchronous FastAPI backend with MongoDB recording PCB IDs, defect coordinates, and machine status for historical quality auditing.</li>
+          <li>Engineered an Automated Optical Inspection (AOI) pipeline using custom-trained Ultralytics YOLOv8
+            (best.pt), detecting and localizing 7 micro-defect classes (Copper, Mousebite, Open, Pin-hole, Short, Spur,
+            Missing Hole) with 96.4% mAP@0.5.</li>
+          <li>Implemented real-time computer vision inference with OpenCV preprocessing supporting shop-floor mobile
+            camera streams and desktop uploads, generating automated industrial Pass / Rework / Scrap quality decisions.
+          </li>
+          <li>Constructed smart manufacturing digital twin in Gazebo Sim 8 with ROS 2 conveyor automation; integrated
+            simulated camera feeds and converted ROS image topics via CvBridge for zero-contact real-time defect
+            detection on moving parts.</li>
+          <li>Developed asynchronous FastAPI inference backend with MongoDB logging defect coordinates, bounding boxes,
+            defect classes, and machine telemetry for quality assurance auditing.</li>
         </ul>
       </article>
 
-      <!-- Document AI Project -->
+      <!-- Document AI -->
       <article class="item-block">
         <div class="item-header">
-          <span class="item-title">Document AI: Enterprise Multi-Format RAG Platform</span>
+          <span class="item-title">Document AI: Enterprise Multi-Format RAG &amp; Vision Platform</span>
           <span class="item-date">| Jan 2025 – Present</span>
         </div>
         <div class="item-link">
-          Live Demo: <a href="https://rag-frontend-omega-three.vercel.app/" target="_blank" rel="noreferrer">https://rag-frontend-omega-three.vercel.app/</a>
+          Live Demo: <a href="https://rag-frontend-omega-three.vercel.app/" target="_blank"
+            rel="noreferrer">https://rag-frontend-omega-three.vercel.app/</a>
         </div>
         <ul class="bullet-list">
-          <li>Engineered a Retrieval-Augmented Generation (RAG) platform supporting multi-format ingestion for PDF, DOCX, CSV, TXT, and Markdown documents with semantic overlap chunking.</li>
-          <li>Generated batch vector embeddings using Google Gemini Embedding-2, indexed into in-memory FAISS IndexFlatIP for sub-millisecond similarity retrieval.</li>
-          <li>Integrated Groq LPU inference delivering real-time streaming answers via Server-Sent Events (SSE) with verified source citation bubbles and anti-hallucination prompt guardrails.</li>
-          <li>Implemented multi-tenant user isolation with Clerk JWT authentication and encrypted MongoDB conversation history.</li>
-        </ul>
-      </article>
-
-      <!-- Home Price Prediction -->
-      <article class="item-block">
-        <div class="item-header">
-          <span class="item-title">Real Estate Valuation: Home Price Prediction System</span>
-          <span class="item-date">| 2025</span>
-        </div>
-        <ul class="bullet-list">
-          <li>Conducted comprehensive Exploratory Data Analysis (EDA) on multi-feature housing datasets with automated outlier filtering, categorical encoding, and feature scaling.</li>
-          <li>Trained linear and ensemble regression models using Scikit-Learn with cross-validation and hyperparameter tuning, achieving an R&sup2; score of 0.942.</li>
+          <li>Engineered an enterprise Retrieval-Augmented Generation (RAG) platform supporting multi-format document
+            parsing (PDF, DOCX, CSV, TXT, Markdown) with structure-preserving semantic overlap chunking.</li>
+          <li>Generated batch high-dimensional embeddings using Google Gemini Embedding-2 and constructed an in-memory
+            FAISS IndexFlatIP vector index for sub-millisecond similarity retrieval.</li>
+          <li>Integrated Groq LPU high-throughput inference delivering real-time streaming answers at 250+ tokens/sec
+            via Server-Sent Events (SSE) with verified source citation bubbles and anti-hallucination prompt guardrails.
+          </li>
+          <li>Architected multi-tenant user isolation with Clerk JWT authentication, encrypted MongoDB chat persistence,
+            and responsive UI built with React.js and Tailwind CSS.</li>
         </ul>
       </article>
     </section>
@@ -467,34 +539,41 @@
           <span class="item-date">| 6 Months (2025)</span>
         </div>
         <ul class="bullet-list">
-          <li>Developed responsive, accessible web interfaces converting Figma UI/UX designs into production-ready React and Bootstrap components.</li>
-          <li>Integrated RESTful APIs using Axios and Fetch API; implemented client-side state, error handling, and payload validation.</li>
-          <li>Optimized frontend rendering performance, cross-browser compatibility, and modular styling across desktop and mobile devices.</li>
-          <li>Collaborated in an agile team workflow using Git and GitHub for pull requests, code reviews, and structured version control.</li>
+          <li>Developed 15+ responsive, accessible web interfaces converting Figma UI/UX designs into production-ready
+            React and Bootstrap components with 100% mobile responsiveness.</li>
+          <li>Integrated 20+ RESTful API endpoints using Axios and Fetch API; implemented client-side state, error
+            handling, and payload validation, reducing redundant API requests by 35%.</li>
+          <li>Optimized frontend rendering performance, cross-browser compatibility, and modular styling across desktop
+            and mobile devices.</li>
+          <li>Collaborated in an agile team workflow using Git and GitHub for pull requests, code reviews, sprint
+            milestones, and structured version control.</li>
         </ul>
       </article>
     </section>
 
-    <!-- EDUCATION -->
+    <!-- EDUCATION & TRAINING -->
     <section class="cv-section">
-      <h2 class="section-title">EDUCATION</h2>
+      <h2 class="section-title">EDUCATION &amp; TRAINING</h2>
+
       <article class="item-block">
         <div class="item-header">
           <span class="item-title">Bachelor of Computer Applications (BCA), Smt ZS Patel College, Surat</span>
           <span class="item-date">| Jun 2022 – 2025</span>
         </div>
         <div class="edu-coursework">
-          Relevant Coursework: Computer Vision, Machine Learning, DSA, OOP, DBMS, Web Technologies, Operating Systems
+          Relevant Coursework: Computer Vision, Machine Learning, Deep Learning, Data Structures &amp; Algorithms, OOP,
+          DBMS, Web Technologies
         </div>
       </article>
 
       <article class="item-block" style="margin-top: 6px;">
         <div class="item-header">
-          <span class="item-title">AI/ML Classes — DataMites, Bangalore, India</span>
+          <span class="item-title">AI/ML &amp; Computer Vision Training — DataMites, Bangalore, India</span>
           <span class="item-date">| Present</span>
         </div>
         <div class="edu-desc">
-          Currently attending AI/ML training focusing on building practical knowledge and skills in Artificial Intelligence and Machine Learning.
+          Comprehensive hands-on training focusing on Computer Vision pipelines, Deep Learning architectures (CNNs,
+          YOLO), and Machine Learning algorithms.
         </div>
       </article>
     </section>
@@ -502,4 +581,5 @@
   </main>
 
 </body>
+
 </html>

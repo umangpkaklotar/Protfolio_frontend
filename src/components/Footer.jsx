@@ -32,6 +32,7 @@ const Footer = () => {
     { label: 'Skills', href: '#skills' },
     { label: 'Projects', href: '#projects' },
     { label: 'Journey', href: '#experience' },
+    { label: 'Resume', href: '/resume-1page.pdf.pdf', isDownload: true },
     { label: 'Contact', href: '#contact' },
   ];
 
@@ -60,7 +61,12 @@ const Footer = () => {
             <h4 className="footer-col-title">Navigation</h4>
             <div className="footer-nav-links">
               {navItems.map((item) => (
-                <a key={item.href} href={item.href} className="footer-nav-link">
+                <a
+                  key={item.href}
+                  href={item.href}
+                  className="footer-nav-link"
+                  {...(item.isDownload ? { download: 'Umang_Kaklotar_Resume.pdf', target: '_blank', rel: 'noreferrer' } : {})}
+                >
                   {item.label}
                 </a>
               ))}

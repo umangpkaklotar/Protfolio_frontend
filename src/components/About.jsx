@@ -9,6 +9,7 @@ import {
   Code2,
   FolderGit2,
   MapPin,
+  FileDown,
 } from 'lucide-react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -350,6 +351,15 @@ const About = () => {
             <div className="about-cta-actions">
               <a className="hero-button hero-button-primary" href="#projects">
                 Explore Projects <ArrowUpRight size={17} strokeWidth={1.8} />
+              </a>
+              <a
+                className="hero-button hero-button-secondary"
+                href="/resume-1page.pdf.pdf"
+                download="Umang_Kaklotar_Resume.pdf"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Download Resume <FileDown size={16} />
               </a>
               <a className="hero-button hero-button-secondary" href="#contact">
                 Contact Me <Mail size={16} />

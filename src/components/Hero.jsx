@@ -1,5 +1,5 @@
 import React, { useLayoutEffect, useRef } from 'react';
-import { ArrowDown, ArrowUpRight, Code2, Sparkles } from 'lucide-react';
+import { ArrowDown, ArrowUpRight, Code2, Sparkles, FileDown } from 'lucide-react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import portrait from '../assets/umang-portrait.jpeg';
@@ -140,6 +140,15 @@ const Hero = () => {
           <div className="hero-actions">
             <a className="hero-button hero-button-primary" href="#projects">
               Explore My Work <ArrowUpRight size={17} strokeWidth={1.8} />
+            </a>
+            <a
+              className="hero-button hero-button-secondary"
+              href="/resume-1page.pdf.pdf"
+              download="Umang_Kaklotar_Resume.pdf"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <FileDown size={17} strokeWidth={1.8} /> Download Resume
             </a>
             <a className="hero-button hero-button-secondary" href="#contact">Contact Me</a>
           </div>

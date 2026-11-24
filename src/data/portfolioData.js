@@ -12,7 +12,7 @@ export const personalInfo = {
   github: "https://github.com/umangpkaklotar?tab=repositories",
   linkedin: "https://www.linkedin.com/in/umang-kaklotar-802099303/",
   availability: "Available for Freelance",
-  resume: "/resume.pdf"
+  resume: "/resume-1page.pdf.pdf"
 };
 
 export const skills = [
@@ -83,24 +83,6 @@ export const projects = [
     color: "#1e1428",
     link: RAG_APP_URL,
     hasCaseStudy: true,
-  },
-  {
-    id: 6,
-    title: "AI Code Converter",
-    category: "AI / Application",
-    description: "An AI-powered application designed to help convert code between programming languages.",
-    tech: ["React", "Node.js", "OpenAI API"],
-    color: "#16213e",
-    link: "#"
-  },
-  {
-    id: 7,
-    title: "Home Price Prediction",
-    category: "Machine Learning",
-    description: "A machine-learning project that predicts estimated house prices from property features.",
-    tech: ["Python", "Scikit-Learn", "Pandas"],
-    color: "#0f3460",
-    link: "#"
   }
 ];
 
