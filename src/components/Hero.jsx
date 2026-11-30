@@ -163,8 +163,8 @@ const Hero = () => {
               <span className="hero-stat-copy"><strong>AI/ML</strong><small>Focus area</small></span>
             </div>
             <div className="hero-stat">
-              <span className="hero-stat-icon"><span className="hero-stat-bracket">01</span></span>
-              <span className="hero-stat-copy"><strong>{internshipDuration}</strong><small>Internship</small></span>
+              <span className="hero-stat-icon"><span className="hero-stat-bracket">02</span></span>
+              <span className="hero-stat-copy"><strong>{internshipDuration}</strong><small>Internships</small></span>
             </div>
           </div>
 

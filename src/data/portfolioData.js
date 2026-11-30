@@ -32,6 +32,14 @@ export const experience = [
     year: "2025",
     description: "Worked on frontend web development, building responsive websites and converting interface designs into interactive web pages. Gained practical experience with JavaScript, REST API integration, version control, responsive frameworks, website performance, and cross-browser compatibility.",
     tech: ["HTML5", "CSS3", "JavaScript", "REST APIs", "Axios", "Git", "GitHub", "Bootstrap", "Tailwind CSS"]
+  },
+  {
+    id: 2,
+    role: "AI Engineer Intern (AIEngg)",
+    company: "Rubixe.com",
+    duration: "15 May 2026 – 15 November 2026",
+    year: "2026",
+    description: "Focused on AI Engineering, POC projects, data analytics, and project-based, client-oriented work."
   }
 ];
 

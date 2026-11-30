@@ -8,18 +8,23 @@ gsap.registerPlugin(ScrollTrigger);
 const Experience = () => {
   const comp = useRef();
 
+  const mapExperienceItem = (exp) => ({
+    id: `exp-${exp.id}`,
+    date: exp.year || exp.duration,
+    badge: 'Work Experience',
+    badgeClass: 'badge-work',
+    title: `${exp.role} — ${exp.company}`,
+    subtitle: exp.duration,
+    description: exp.description,
+  });
+
+  const earlierExperience = experience.filter((exp) => Number(exp.year) <= 2025);
+  const laterExperience = experience.filter((exp) => !(Number(exp.year) <= 2025));
+
   // Combine experience, education, and training into a single timeline array
   const timelineData = [
-    ...experience.map((exp, index) => ({
-      id: `exp-${exp.id}`,
-      date: exp.year || exp.duration,
-      badge: 'Work Experience',
-      badgeClass: 'badge-work',
-      title: `${exp.role} — ${exp.company}`,
-      subtitle: exp.duration,
-      description: exp.description,
-    })),
-    ...education.map((edu, index) => ({
+    ...earlierExperience.map(mapExperienceItem),
+    ...education.map((edu) => ({
       id: `edu-${edu.id}`,
       date: edu.year,
       badge: 'Education',
@@ -28,6 +33,7 @@ const Experience = () => {
       subtitle: '',
       description: '',
     })),
+    ...laterExperience.map(mapExperienceItem),
     ...(training || []).map((trn) => ({
       id: `trn-${trn.id}`,
       date: trn.year,

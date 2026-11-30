@@ -110,8 +110,7 @@ const Footer = () => {
             </div>
 
             <div className="footer-location-tag">
-              LOC // SURAT, GUJARAT, INDIA<br />
-              COORDINATES // 21.1702° N, 72.8311° E
+              LOC // BANGALORE, KARNATAKA, INDIA
             </div>
           </div>
         </div>

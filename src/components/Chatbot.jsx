@@ -280,10 +280,6 @@ const Chatbot = () => {
               <div className="chatbot-header-meta">
                 <div className="chatbot-header-title">
                   <strong>UMANG AI</strong>
-                  <span className="chatbot-badge">RAG ACTIVE</span>
-                </div>
-                <div className="chatbot-header-sub">
-                  Portfolio Knowledge Grounded
                 </div>
               </div>
             </div>

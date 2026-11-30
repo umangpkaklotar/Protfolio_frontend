@@ -56,7 +56,7 @@ const About = () => {
     return () => ctx.revert();
   }, []);
 
-  const latestExp = experience[0] || {};
+  const latestExp = experience[experience.length - 1] || experience[0] || {};
   const eduInfo = education[0] || {};
 
   return (
@@ -204,7 +204,7 @@ const About = () => {
                   <br />
                   &nbsp;&nbsp;<span className="about-json-key">"experience"</span>: <span className="about-json-string">"{latestExp.company || 'Jemistry Info Solutions'} ({latestExp.duration || '6 months'})"</span>,
                   <br />
-                  &nbsp;&nbsp;<span className="about-json-key">"location"</span>: <span className="about-json-string">"Surat, Gujarat, India"</span>,
+                  &nbsp;&nbsp;<span className="about-json-key">"location"</span>: <span className="about-json-string">"Bangalore, India"</span>,
                   <br />
                   &nbsp;&nbsp;<span className="about-json-key">"status"</span>: <span className="about-json-string">"Available for freelance &amp; high-impact roles"</span>,
                   <br />
@@ -308,8 +308,8 @@ const About = () => {
               </div>
               <div className="about-stat-meta">
                 <small>Experience</small>
-                <strong>Frontend Intern</strong>
-                <span>{latestExp.company || 'Jemistry Info Solutions'} (6 Mos)</span>
+                <strong>AI &amp; Frontend Intern</strong>
+                <span>Rubixe.com &amp; Jemistry</span>
               </div>
             </div>
 
@@ -330,7 +330,7 @@ const About = () => {
               </div>
               <div className="about-stat-meta">
                 <small>Location</small>
-                <strong>Surat, India</strong>
+                <strong>Bangalore, India</strong>
                 <span>Available for Remote &amp; Freelance</span>
               </div>
             </div>

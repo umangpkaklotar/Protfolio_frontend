@@ -198,8 +198,8 @@ const Contact = () => {
                   <MapPin size={19} />
                 </span>
                 <div className="contact-channel-meta">
-                  <span className="contact-channel-label">Base Coordinates</span>
-                  <span className="contact-channel-value">Surat, Gujarat, India // 21.17° N</span>
+                  <span className="contact-channel-label">Location</span>
+                  <span className="contact-channel-value">Bangalore, Karnataka, India</span>
                 </div>
               </div>
             </div>
